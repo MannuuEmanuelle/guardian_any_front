@@ -1,0 +1,54 @@
+<div class="mobile-container">
+  <!-- Cabeçalho -->
+  <header class="app-header">
+    <h1>Guardian Any</h1>
+    <p>Análise de Estímulo em Vídeos</p>
+  </header>
+
+  <main class="content">
+    <!-- Área de Input -->
+    <section class="input-section">
+      <label for="url-input">Cole a URL do vídeo (YouTube/TikTok):</label>
+      <div class="search-box">
+        <input 
+          id="url-input"
+          type="text" 
+          [(ngModel)]="videoUrl" 
+          placeholder="https://..."
+        />
+        <button (click)="analisarVideo()" [disabled]="!videoUrl">Classificar</button>
+      </div>
+    </section>
+
+    <!-- Resultados (Apenas aparece após o clique) -->
+    <section class="result-section" *ngIf="resultadoAnalise">
+      <h3>Resultado da Análise</h3>
+      
+      <div class="classification-card" [ngClass]="resultadoAnalise.classe">
+        <span>Classificação: <strong>{{ resultadoAnalise.classeText }}</strong></span>
+      </div>
+
+      <div class="histogram-container">
+        <h4>Histograma de Frequências</h4>
+        <img [src]="resultadoAnalise.histograma" alt="Gráfico do Histograma" class="chart-img">
+      </div>
+    </section>
+
+    <!-- Vitrine Fictícia (Apenas Design) -->
+    <section class="history-section" *ngIf="!resultadoAnalise">
+      <h3>Exemplos de Classificação</h3>
+      <div class="example-card">
+        <div class="bullet estimulante"></div>
+        <p>Gameplay Acelerada (Altamente Estimulante)</p>
+      </div>
+      <div class="example-card">
+        <div class="bullet moderado"></div>
+        <p>Videoaula de Programação (Moderado)</p>
+      </div>
+      <div class="example-card">
+        <div class="bullet pouco-estimulante"></div>
+        <p>Sons de Chuva para Dormir (Pouco Estimulante)</p>
+      </div>
+    </section>
+  </main>
+</div>

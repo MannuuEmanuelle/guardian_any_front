@@ -1,0 +1,129 @@
+:host {
+  display: block;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.mobile-container {
+  max-width: 480px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  min-height: 100vh;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background-color: #4f46e5;
+  color: white;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.app-header p {
+  margin: 4px 0 0 0;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.content {
+  padding: 16px;
+  flex: 1;
+}
+
+.input-section label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #334155;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.search-box button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 0 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-box button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.result-section, .history-section {
+  margin-top: 24px;
+}
+
+.result-section h3, .history-section h3 {
+  font-size: 1.1rem;
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.classification-card {
+  padding: 16px;
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.classification-card.estimulante { background-color: #ef4444; }
+.classification-card.moderated, .classification-card.moderado { background-color: #f59e0b; }
+.classification-card.pouco-estimulante { background-color: #10b981; }
+
+.chart-img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.example-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #f1f5f9;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.bullet {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.bullet.estimulante { background-color: #ef4444; }
+.bullet.moderado { background-color: #f59e0b; }
+.bullet.pouco-estimulante { background-color: #10b981; }
+
+.example-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
